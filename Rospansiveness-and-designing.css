@@ -1,0 +1,276 @@
+@media (max-width: 1280px) {
+
+    html {
+        font-size: .6rem;
+    }
+
+    .img-section img {
+        max-width: 40rem;
+    }
+
+    .contact .input-box .input-filed .focus {
+        border: 1px solid gold;
+        position: absolute;
+        width: 2rem;
+        height: 2rem;
+        border-bottom-right-radius: 5rem;
+        background-color: goldenrod;
+        box-shadow: 1rem 1rem 3rem .1rem gold;
+    }
+
+    .home-section h1 {
+        font-size: 5.1rem
+    }
+
+    .home-section .content-section {
+        padding: 2.1rem;
+        margin: .4rem;
+    }
+}
+
+@media (max-width: 840px) {
+    .home-section {
+        :is(h1, .img-section img) {
+            font-size: 4.2rem;
+            width: 48vw;
+        }
+    }
+}
+
+@media (max-width: 770px) {
+    html {
+        font-size: .3rem;
+    }
+
+    .home-section .content-section h1 {
+        font-size: 5rem;
+
+    }
+}
+
+
+@media (max-width: 460px) {
+    html {
+        font-size: 20%;
+    }
+
+    .header {
+        padding: .4rem 1rem;
+        width: 100%;
+    }
+
+    .home-section .content-section h1 {
+        font-size: 3.8rem;
+    }
+
+    .content-section {
+        :is(h1, h2, p) {
+            padding: .4rem 0;
+        }
+    }
+
+    .home-section .content-section {
+        padding: 1.6rem;
+    }
+
+    .img-section img {
+        max-width: 38vw;
+        object-fit: cover;
+    }
+
+    .content-section button {
+        border: 1px solid;
+        padding: 4px 5px;
+        font-size: 1.7rem;
+        transition: 2s;
+    }
+
+    /* special design for contact section for responsive desgin for a width 460 mobile width 1*/
+    .contact .input-box {
+        width: 120%;
+        justify-self: center;
+    }
+
+    .contact .textarea-filed {
+        width: 120%;
+        justify-self: center;
+    }
+
+
+    /* 1 */
+}
+
+@media (max-width: 275px) {
+    .img-section img {
+        border: 1px solid;
+    }
+
+    .content-section {
+        html {
+            font-size: 15%;
+        }
+
+        h2 {
+            border: 1px solid;
+            font-size: 3.2rem;
+        }
+
+        p {
+            font-size: 1.4rem;
+        }
+    }
+}
+
+/* button,& hover effects */
+.btn button::before {
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 0%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background: var(--second-bg-color);
+
+    transition: .7s;
+}
+
+.btn button:hover::before {
+    width: 100%;
+    box-shadow: 0rem 2rem 2rem rgba(151, 24, 24, 0.201) inset;
+}
+
+.btn button {
+    transition: .6s;
+}
+
+.btn button:hover {
+    background: var(--second-bg-color);
+    box-shadow: gold 0rem 0rem 2rem;
+}
+
+.services .content-box .content:before {
+    position: absolute;
+    content: '';
+    width: 0;
+    box-shadow: 0rem .2rem 2rem rgba(255, 217, 0, 0.963);
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: var(--main-color);
+    z-index: -1;
+    opacity: 70%;
+    transition: .7s;
+}
+
+.services .content-box .content:hover:before {
+    width: 100%;
+    background-color: var(--second-bg-color);
+}
+
+/* My-Projects section hover effects */
+.project-box .elativeproject-content::before {
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: var(--main-color);
+    z-index: -1;
+    overflow: hidden;
+    opacity: 70%;
+    transition: .7s;
+}
+
+.project-box .project-content:hover:before {
+    width: 100%;
+    background-color: var(--second-bg-color);
+}
+
+/* contact section hover effects */
+.contact form .input-box .input-filed input:focus {
+    font-size: 1.3rem;
+    background: transparent;
+    transition: .6s;
+    border-style: dotted;
+}
+
+.contact form .textarea-filed textarea:focus {
+    background-color: transparent;
+    transition: .6s;
+    border-top-left-radius: 30% 2rem;
+    border-top-right-radius: 30% 2rem;
+    border: .8rem #1291db double;
+    font-size: 1.4rem;
+}
+
+/* header designing */
+.header .navbar a::before {
+    position: absolute;
+    content: '';
+    width: 0%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: #1291db;
+    overflow: hidden;
+    z-index: -1;
+    border-radius: .7rem;
+    transition: .5s;
+}
+
+.header .navbar a:hover::before {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.575);
+
+}
+
+.header a:nth-child(1)::before {
+    content: '';
+    width: 0rem;
+    height: 1rem;
+    margin: -.2rem;
+    top: 0;
+    left: 0;
+    position: absolute;
+    border-bottom-right-radius: 7rem;
+    box-shadow: .8rem .6rem 1rem;
+    background: #1291db;
+    z-index: -1;
+
+}
+
+.header a:nth-child(1):hover:before {
+    width: 30%;
+    height: 30%;
+    background: rgba(218, 165, 32, 0.699);
+
+}
+
+.project .project-column .project-box {
+    position: relative;
+    z-index: 1;
+}
+
+.project .project-column .project-box::before {
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #1291db;
+    overflow: hidden;
+    z-index: -1;
+    transition: .6s;
+}
+
+.project .project-column .project-box:hover::before {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.406);
+}
+
+/* home-section h2 animation effects effects creation */
+
+
